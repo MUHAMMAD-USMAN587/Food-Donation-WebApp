@@ -36,8 +36,8 @@ if ($conn->connect_error) {
 
 // Static content
 $contactInfo = [
-    'address' => 'Ward no.8 mohallah saeed abad bhowana district chiniot',
-    'phone' => '+923430540094',
+    'address' => 'Ward district cot',
+    'phone' => '+92',
     'email' => 'contact@foodbridge.org',
     'hours' => 'Monday-Friday: 9am-6pm<br>Saturday: 10am-4pm<br>Sunday: Closed'
 ];
@@ -979,4 +979,5 @@ if (isset($conn)) {
         });
     </script>
 </body>
+
 </html>
