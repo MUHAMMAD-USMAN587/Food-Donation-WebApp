@@ -1,0 +1,9 @@
+{
+    "platformName": "Foodbridge",
+    "timezone": "UTC-5",
+    "twoFactorAuth": true,
+    "passwordPolicy": false,
+    "sessionTimeout": 150,
+    "primaryColor": "#3f0aff",
+    "themeMode": "light"
+}
